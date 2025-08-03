@@ -1,0 +1,66 @@
+.bg-img{
+    background: url('/a/img/hero-1-bg.jpg');
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    margin-right: auto;
+    margin-left: auto;
+}
+.btn{
+ background: #6c57d2;
+ color: #fff;
+ display: inline-block;
+ font-size: 20px;
+ font-weight: 900;
+ padding: 14px 10px 14px 20px;
+ border: 1px solid transparent;
+ transition: all .3s ease-in-out;
+ position: relative;
+ z-index: 1;
+ border-radius: 6px;
+ overflow: hidden;
+}
+.btn-transparent{
+ background: transparent;
+ color: orange;
+ display: inline-block;
+ font-size: 20px;
+ font-weight: 900;
+ padding: 14px 10px 14px 20px;
+ border: 1px solid orange;
+ transition: all .3s ease-in-out;
+ position: relative;
+ z-index: 1;
+ border-radius: 6px;
+ overflow: hidden;
+}
+.service{
+    background: url('/a/img/service-bg.jpg');
+        height: ;
+        width: 100%;
+        background-repeat: no-repeat;
+}
+.bg-pricing{
+    background: url('/a/img/pricing-bg.jpg');
+        height: ;
+        width: 100%;
+        background-repeat: no-repeat;
+}
+.bg-contact{
+    background: url('/a/img/contact-bg.jpg');
+        height: ;
+        width: 100%;
+        background-repeat: no-repeat;
+}
+.bg-testmonials{
+    background: url('/a/img/testimonial-1-bg.jpg');
+        height: 100vh;
+        width: 100%;
+        background-repeat: no-repeat;
+}
+.bg-support{
+    background: url('/a/img/cta-support-bg.jpg');
+        width: 1320px;
+        height: 495px;
+        background-repeat: no-repeat;
+}
